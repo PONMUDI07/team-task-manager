@@ -211,7 +211,12 @@ The application uses a multi-stage Docker build with:
 | db | PostgreSQL 18 | 5432 |
 
 | adminer | Optional database browser | 8081 |
+## Application Screenshot
 
+The Canteen Queue application running successfully
+with Docker Compose and PostgreSQL.
+
+![Canteen Queue Working](./canteen-queue-working.png)
 
 
 \## Environment variables

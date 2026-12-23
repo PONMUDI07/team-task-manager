@@ -1,0 +1,26 @@
+{
+  "name": "team-task-manager",
+  "version": "1.0.0",
+  "description": "A beginner-friendly project demonstrating Git workflow, branching and pull requests.",
+  "main": "taskUtils.js",
+  "scripts": {
+    "test": "vitest run",
+    "lint": "eslint ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PONMUDI07/team-task-manager.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/PONMUDI07/team-task-manager/issues"
+  },
+  "homepage": "https://github.com/PONMUDI07/team-task-manager#readme",
+  "devDependencies": {
+    "eslint": "^10.17.0",
+    "vitest": "^5.1.2"
+  }
+}

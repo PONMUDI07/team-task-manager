@@ -28,8 +28,17 @@
             }
 
             const li = document.createElement("li");
-            li.textContent = task;
+            li.textContent = task + " - Pending";
 
+            const button = document.createElement("button");
+            button.textContent = "Mark as Completed";
+
+            button.onclick = function() {
+                li.textContent = task + " - Completed";
+                button.remove();
+            };
+
+            li.appendChild(button);
             document.getElementById("taskList").appendChild(li);
             input.value = "";
         }

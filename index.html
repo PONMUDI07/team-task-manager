@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,7 +10,15 @@
     <p>Manage your daily tasks easily.</p>
 
     <h2>Add a New Task</h2>
+
     <input type="text" id="taskInput" placeholder="Enter your task">
+
+    <select id="taskPriority">
+        <option value="High">High Priority</option>
+        <option value="Medium" selected>Medium Priority</option>
+        <option value="Low">Low Priority</option>
+    </select>
+
     <button onclick="addTask()">Add Task</button>
 
     <h2>My Tasks</h2>
@@ -20,6 +27,7 @@
     <script>
         function addTask() {
             const input = document.getElementById("taskInput");
+            const priority = document.getElementById("taskPriority").value;
             const task = input.value.trim();
 
             if (task === "") {
@@ -28,13 +36,13 @@
             }
 
             const li = document.createElement("li");
-            li.textContent = task + " - Pending";
+            li.textContent = task + " - " + priority + " Priority - Pending";
 
             const button = document.createElement("button");
             button.textContent = "Mark as Completed";
 
             button.onclick = function() {
-                li.textContent = task + " - Completed";
+                li.firstChild.textContent = task + " - " + priority + " Priority - Completed ";
                 button.remove();
             };
 

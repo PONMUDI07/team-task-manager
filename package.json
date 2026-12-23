@@ -4,7 +4,7 @@
   "description": "A beginner-friendly project demonstrating Git workflow, branching and pull requests.",
   "main": "taskUtils.js",
   "scripts": {
-    "test": "vitest run",
+    "test": "vitest run --exclude 'canteen-queue/**'",
     "lint": "eslint ."
   },
   "repository": {

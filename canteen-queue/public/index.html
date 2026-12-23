@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canteen Queue</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Canteen Queue</h1>
+      <p>Take a token, then sit down. This page tells you when it is your turn.</p>
+    </header>
+
+    <section class="board" aria-label="The queue now">
+      <div><span class="label">Now serving</span><strong id="serving">-</strong></div>
+      <div><span class="label">Waiting</span><strong id="waiting">-</strong></div>
+      <div><span class="label">A new token waits about</span><strong id="next-wait">-</strong></div>
+    </section>
+
+    <section class="mine" aria-labelledby="mine-title">
+      <h2 id="mine-title">Your token</h2>
+      <p id="my-token" class="token" aria-live="polite">You have no token yet.</p>
+      <p id="my-wait" class="wait"></p>
+      <button id="take" type="button">Take a token</button>
+      <p id="error" class="error" role="alert"></p>
+    </section>
+
+    <details class="staff">
+      <summary>Counter staff</summary>
+      <form id="call">
+        <label for="key">Staff key</label>
+        <div class="row">
+          <input id="key" type="password" autocomplete="off" required>
+          <button type="submit">Call the next token</button>
+        </div>
+        <p id="call-result" role="status"></p>
+      </form>
+    </details>
+
+    <footer><span id="status" role="status">Checking the server...</span></footer>
+  </main>
+</body>
+</html>

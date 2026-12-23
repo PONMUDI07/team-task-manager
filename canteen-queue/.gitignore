@@ -1,0 +1,16 @@
+# Dependencies and test output
+node_modules/
+coverage/
+lcov.info
+
+# Settings with secrets: never commit these
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

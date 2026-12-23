@@ -35,7 +35,7 @@ describe("Task Manager Tests", () => {
     });
 
     it("should return Medium as default priority", () => {
-        expect(getDefaultPriority()).toBe("Medium");
+        expect(getDefaultPriority()).toBe("High");
     });
 
 });

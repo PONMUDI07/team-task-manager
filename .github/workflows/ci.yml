@@ -20,12 +20,27 @@ jobs:
         with:
           node-version: 22
           cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            canteen-queue/package-lock.json
 
-      - name: Install dependencies
+      - name: Install root dependencies
         run: npm ci
 
-      - name: Run ESLint
-        run: npm run lint
+      - name: Install Canteen Queue dependencies
+        run: npm ci
+        working-directory: canteen-queue
 
-      - name: Run automated tests
+      - name: Run root ESLint
+        run: npm run lint -- --ignore-pattern "canteen-queue/**"
+
+      - name: Run root tests
         run: npm test
+
+      - name: Run Canteen Queue ESLint
+        run: npm run lint
+        working-directory: canteen-queue
+
+      - name: Run Canteen Queue tests
+        run: npm test
+        working-directory: canteen-queue
